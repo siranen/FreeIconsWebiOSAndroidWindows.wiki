@@ -1,11 +1,11 @@
 
 ## Contents
 ***                              	    
-# All in One Icon Set (Include icons for Windows, Web, iOS and Android) 	
-# Windows Icon Set (Include icons only for Windows Universal Apps)                     
-# Android Icon Set (Include icons only for Android Apps Icons)	
-# iOS Icon Set (Include icons only for iOS Apps Icons)	
-# Web Icon Set (Include icons only for Web Apps Icons)	
+### All in One Icon Set (Include icons for Windows, Web, iOS and Android) 	
+### Windows Icon Set (Include icons only for Windows Universal Apps)                     
+### Android Icon Set (Include icons only for Android Apps Icons)	
+### iOS Icon Set (Include icons only for iOS Apps Icons)	
+### Web Icon Set (Include icons only for Web Apps Icons)	
 ***
 ### Icon for the web
 
