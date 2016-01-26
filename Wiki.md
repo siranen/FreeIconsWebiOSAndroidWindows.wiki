@@ -3,7 +3,9 @@
 ***                              	    
 ### [All in One Icon Set (Include icons for Windows, Web, iOS and Android) ](https://github.com/siranen/FreeIconsWebiOSAndroidWindows/releases/tag/1)	
 ### Windows Icons Set (Include icons only for Windows Apps Icons)        
-[Desktop + Mobile](http://www.iconswindows.com/image/s3.jpg)             
+Desktop + Mobile
+<a href="http://www.iconswindows.com/image/s3.jpg" target="_blank"><img src="http://www.iconswindows.com/image/s3.jpg" border="0" alt=""></a>
+          
 ### Android Icons Set (Include icons only for Android Apps Icons)	
 ### iOS Icons Set (Include icons only for iOS Apps Icons)	
 ### Web Icons Set (Include icons only for Web Apps Icons)	
