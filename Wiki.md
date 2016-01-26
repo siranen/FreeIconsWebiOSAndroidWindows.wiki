@@ -1,7 +1,7 @@
 
 ## Contents
 ***                              	    
-### All in One Icon Set (Include icons for Windows, Web, iOS and Android) 	
+### [All in One Icon Set (Include icons for Windows, Web, iOS and Android) ](https://github.com/siranen/FreeIconsWebiOSAndroidWindows/releases/tag/1)	
 ### Windows Icon Set (Include icons only for Windows Universal Apps)                     
 ### Android Icon Set (Include icons only for Android Apps Icons)	
 ### iOS Icon Set (Include icons only for iOS Apps Icons)	
