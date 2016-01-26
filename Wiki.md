@@ -1,11 +1,11 @@
 
-
+## Contents
 ***                              	    
-1. 1.	All in One Icon Set (Include icons for Windows, Web, iOS and Android) 	All in One Icon Set
-1. 2.	Windows Icon Set (Include icons only for Windows Universal Apps)                     	Windows Icon Set
-1. 3.	Android Icon Set (Include icons only for Android Apps Icons)	Android Icon Set
-1. 4.	iOS Icon Set (Include icons only for iOS Apps Icons)	iOS Icon Set
-1. 5.	Web Icon Set (Include icons only for Web Apps Icons)	Web Icon Set
+1.	# All in One Icon Set (Include icons for Windows, Web, iOS and Android) 	
+2.	# Windows Icon Set (Include icons only for Windows Universal Apps)                     
+3.	# Android Icon Set (Include icons only for Android Apps Icons)	
+4.	# iOS Icon Set (Include icons only for iOS Apps Icons)	
+5.	# Web Icon Set (Include icons only for Web Apps Icons)	
 ***
 ### Icon for the web
 
@@ -58,4 +58,3 @@ The imageset contains the single, double and triple density images (1x, 2x, 3x) 
    ##   Awesome Icons Collection. Specially for Windows Universal Apps.
 
     #  Rich collection for Windows Universal Application. Just Awesome.
-
